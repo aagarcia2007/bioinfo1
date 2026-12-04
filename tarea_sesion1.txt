@@ -1,0 +1,22 @@
+El video me pareció interesante porque muestra cómo un problema 
+matemático planteado hace varios siglos, como el de los siete puentes 
+de Königsberg, puede tener aplicaciones en la bioinformática moderna, 
+específicamente en el ensamblaje de genomas. Me llamó la atención cómo 
+la teoría de grafos, desarrollada a partir de los trabajos de Euler, 
+puede ayudar a resolver un problema biológico tan complejo como 
+reconstruir una secuencia de ADN a partir de pequeños fragmentos. 
+Como estudiante de Ciencias Genómicas, considero que es un buen ejemplo 
+de cómo las matemáticas, la programación y la biología se complementan 
+para resolver problemas que difícilmente podrían abordarse desde una sola
+ disciplina.
+
+Creo que estos conocimientos podrían ayudarme en futuros proyectos de 
+investigación que involucren el análisis de datos de secuenciación y el
+ ensamblaje de genomas. Comprender los fundamentos matemáticos de los 
+ algoritmos bioinformáticos me permitiría no solo utilizar las 
+ herramientas disponibles, sino también entender cómo funcionan, 
+ reconocer sus limitaciones e interpretar mejor sus resultados. Además,
+  considero que conocer este tipo de estrategias podría ser de gran 
+  utilidad en proyectos relacionados con la identificación de variantes 
+  genéticas y el estudio de enfermedades como el cáncer, áreas en las 
+  que me gustaría trabajar en un futuro.
